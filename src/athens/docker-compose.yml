@@ -1,0 +1,63 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Athens image (gomods/athens on
+    # Docker Hub, the project's own image),
+    # version-pinned to v0.20.0 for amd64 and arm64
+    # (verified from the registry manifest list),
+    # not latest.
+    image: gomods/athens:v0.20.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # Athens defaults to in-memory storage, which
+      # loses every cached module on restart. This
+      # package switches it to disk storage (see the
+      # environment below) rooted at /var/lib/athens
+      # and mounts the TOS data folder there, so the
+      # cached Go modules survive restarts and
+      # upgrades (verified live). An empty folder is
+      # safe: Athens creates the module tree on first
+      # fetch.
+      - /Volume1/DockerAppData/__APP_ID__/data:/var/lib/athens
+    # Proxy port only (3000 inside the container):
+    # the GOPROXY protocol endpoints, the simple
+    # homepage and /healthz are served from this one
+    # port. There is no web dashboard.
+    ports:
+      - "18169:3000"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Disk storage in the TOS data folder instead
+      # of the image default (memory); no external
+      # database is needed.
+      - ATHENS_STORAGE_TYPE=disk
+      - ATHENS_DISK_STORAGE_ROOT=/var/lib/athens
+    # Athens has no login by default (Basic auth is
+    # optional and not configured here, so no fixed
+    # credential is packaged) and serves plain HTTP.
+    # Anyone who can reach the port can use it as a
+    # Go module proxy, and it fetches modules from
+    # the internet on demand, so use it only on a
+    # trusted LAN and never expose it to the
+    # internet (see the .lang, disclosed in all 26
+    # languages).
+    healthcheck:
+      # The image is Alpine-based and ships busybox
+      # wget; the compose probes Athens' own
+      # /healthz endpoint on the fixed port. Proxy
+      # variables are unset first so the probe always
+      # goes directly to loopback. Verified live:
+      # exit 0 against the running server, exit 1
+      # against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; wget -q -O /dev/null http://127.0.0.1:3000/healthz || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18169
+    protocol: http

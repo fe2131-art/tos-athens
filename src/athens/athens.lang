@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Athens TOS 7 Docker application.
+# File name MUST be: athens.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens 是运行在您的 TerraMaster NAS 上的 Go 模块代理与存储，全部在单个容器内。基于官方 gomods/athens 容器镜像打包（MIT）。将 GOPROXY 指向 http://<NAS 地址>:18169 即可获取并缓存 Go 模块；它没有网页仪表板，只有简单的首页。缓存的模块保存在应用数据文件夹中（磁盘存储），无需外部数据库。默认没有登录，使用明文 HTTP，并且会按需从互联网获取模块：请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 78 MB。"
+
+[zh-hk]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens 是運行在您的 TerraMaster NAS 上的 Go 模組代理與儲存，全部在單個容器內。基於官方 gomods/athens 容器映像打包（MIT）。將 GOPROXY 指向 http://<NAS 地址>:18169 即可取得並快取 Go 模組；它沒有網頁儀表板，只有簡單的首頁。快取的模組保存在應用程式資料夾中（磁碟儲存），無需外部資料庫。預設沒有登入，使用明文 HTTP，並且會按需從網際網路取得模組：請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 78 MB。"
+
+[en-us]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens is a Go module proxy and datastore on your TerraMaster NAS, in a single container. Packaged from the official gomods/athens container image (MIT). Point GOPROXY at http://<NAS address>:18169 to fetch and cache Go modules; there is no web dashboard, only a simple homepage. Cached modules stay in the app data folder (disk storage); no external database is needed. It has no login by default, serves plain HTTP, and fetches modules from the internet on demand: trusted LAN only, never expose it to the internet. First download about 78 MB."
+
+[ko-kr]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens는 TerraMaster NAS에서 단일 컨테이너로 실행되는 Go 모듈 프록시 및 데이터 저장소입니다. 공식 gomods/athens 컨테이너 이미지(MIT)로 패키징되었습니다. GOPROXY를 http://<NAS 주소>:18169로 지정하면 Go 모듈을 가져와 캐시할 수 있습니다. 웹 대시보드는 없고 간단한 홈페이지뿐입니다. 캐시된 모듈은 앱 데이터 폴더(디스크 저장소)에 저장되며 외부 데이터베이스가 필요하지 않습니다. 기본적으로 로그인이 없고 평문 HTTP로 제공되며 필요할 때 인터넷에서 모듈을 가져오므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드는 약 78 MB입니다."
+
+[ja-jp]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens は TerraMaster NAS 上の単一コンテナで動く Go モジュールプロキシ／データストアです。公式 gomods/athens コンテナイメージ（MIT）でパッケージングされています。GOPROXY を http://<NAS のアドレス>:18169 に向けると Go モジュールを取得・キャッシュできます。Web ダッシュボードはなく、簡素なホームページのみです。キャッシュしたモジュールはアプリのデータフォルダ（ディスクストレージ）に保存され、外部データベースは不要です。既定ではログインがなく平文 HTTP で提供され、必要に応じてインターネットからモジュールを取得するため、信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。初回ダウンロードは約 78 MB です。"
+
+[de-de]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens ist ein Go-Modul-Proxy und Datenspeicher auf Ihrem TerraMaster NAS in einem einzigen Container. Gepackt aus dem offiziellen gomods/athens-Container-Image (MIT). Richten Sie GOPROXY auf http://<NAS-Adresse>:18169, um Go-Module zu laden und zu cachen; es gibt kein Web-Dashboard, nur eine einfache Startseite. Gecachte Module bleiben im App-Datenordner (Festplattenspeicher); keine externe Datenbank nötig. Standardmäßig gibt es keine Anmeldung, es läuft über unverschlüsseltes HTTP und lädt Module bei Bedarf aus dem Internet: nur im vertrauenswürdigen LAN verwenden, niemals dem Internet aussetzen. Erster Download etwa 78 MB."
+
+[fr-fr]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens est un proxy et un magasin de modules Go sur votre NAS TerraMaster, dans un seul conteneur. Packagé à partir de l'image de conteneur officielle gomods/athens (MIT). Pointez GOPROXY vers http://<adresse du NAS>:18169 pour récupérer et mettre en cache des modules Go ; il n'y a pas de tableau de bord web, seulement une page d'accueil simple. Les modules en cache restent dans le dossier de données de l'application (stockage disque) ; aucune base externe n'est requise. Sans connexion par défaut, en HTTP en clair, il récupère les modules depuis Internet à la demande : réseau local de confiance uniquement, ne l'exposez jamais à Internet. Premier téléchargement d'environ 78 Mo."
+
+[it-it]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens è un proxy e archivio di moduli Go sul tuo NAS TerraMaster, in un singolo container. Pacchettizzato dall'immagine container ufficiale gomods/athens (MIT). Punta GOPROXY a http://<indirizzo NAS>:18169 per scaricare e memorizzare nella cache i moduli Go; non c'è una dashboard web, solo una semplice home page. I moduli nella cache restano nella cartella dati dell'app (archiviazione su disco); non serve un database esterno. Per impostazione predefinita non ha accesso, usa HTTP in chiaro e scarica i moduli da Internet su richiesta: solo LAN fidata, non esporlo mai a Internet. Primo download circa 78 MB."
+
+[es-es]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens es un proxy y almacén de módulos Go en tu NAS TerraMaster, en un solo contenedor. Empaquetado desde la imagen de contenedor oficial gomods/athens (MIT). Apunta GOPROXY a http://<dirección del NAS>:18169 para obtener y almacenar en caché módulos Go; no hay panel web, solo una página de inicio sencilla. Los módulos en caché se quedan en la carpeta de datos de la app (almacenamiento en disco); no se necesita una base de datos externa. Por defecto no tiene inicio de sesión, usa HTTP sin cifrar y obtiene módulos de Internet bajo demanda: solo en una LAN de confianza, nunca lo expongas a Internet. Primera descarga de unos 78 MB."
+
+[hu-hu]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Az Athens egy Go-modulproxy és adattár a TerraMaster NAS-án, egyetlen konténerben. A hivatalos gomods/athens konténerképből csomagolva (MIT). Irányítsa a GOPROXY-t a http://<NAS-cím>:18169 címre a Go-modulok letöltéséhez és gyorsítótárazásához; nincs webes műszerfal, csak egy egyszerű kezdőlap. A gyorsítótárazott modulok az alkalmazás adatmappájában maradnak (lemez tárolás); nincs szükség külső adatbázisra. Alapértelmezés szerint nincs bejelentkezés, titkosítatlan HTTP-t használ, és igény szerint az internetről tölti le a modulokat: csak megbízható LAN-on használja, soha ne tegye ki az internetnek. Az első letöltés körülbelül 78 MB."
+
+[pl-pl]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens to proxy i magazyn modułów Go na Twoim NAS TerraMaster, w jednym kontenerze. Spakowane z oficjalnego obrazu kontenera gomods/athens (MIT). Skieruj GOPROXY na http://<adres NAS>:18169, aby pobierać i buforować moduły Go; nie ma panelu WWW, tylko prostą stronę główną. Zbuforowane moduły pozostają w folderze danych aplikacji (pamięć dyskowa); zewnętrzna baza danych nie jest potrzebna. Domyślnie nie ma logowania, działa przez nieszyfrowany HTTP i pobiera moduły z internetu na żądanie: tylko zaufana sieć LAN, nigdy nie wystawiaj go do internetu. Pierwsze pobranie około 78 MB."
+
+[tr-tr]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan bir Go modül proxy'si ve veri deposudur. Resmi gomods/athens kapsayıcı görüntüsünden paketlenmiştir (MIT). Go modüllerini getirmek ve önbelleğe almak için GOPROXY'yi http://<NAS adresi>:18169 adresine yönlendirin; web paneli yoktur, yalnızca basit bir ana sayfa vardır. Önbelleğe alınan modüller uygulama veri klasöründe (disk depolama) kalır; harici veritabanı gerekmez. Varsayılan olarak giriş yoktur, düz HTTP kullanır ve modülleri isteğe bağlı olarak internetten getirir: yalnızca güvenilir LAN'da kullanın, asla internete açmayın. İlk indirme yaklaşık 78 MB."
+
+[ru-ru]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens — это прокси и хранилище модулей Go на вашем NAS TerraMaster в одном контейнере. Собрано из официального образа контейнера gomods/athens (MIT). Направьте GOPROXY на http://<адрес NAS>:18169, чтобы получать и кэшировать модули Go; веб-панели нет, только простая домашняя страница. Кэшированные модули остаются в папке данных приложения (дисковое хранилище); внешняя база данных не нужна. По умолчанию входа нет, используется обычный HTTP, а модули загружаются из интернета по запросу: только доверенная локальная сеть, никогда не открывайте доступ из интернета. Первая загрузка около 78 МБ."
+
+[pt-pt]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "O Athens é um proxy e arquivo de módulos Go no seu NAS TerraMaster, num único contentor. Empacotado a partir da imagem de contentor oficial gomods/athens (MIT). Aponte o GOPROXY para http://<endereço do NAS>:18169 para obter e guardar em cache módulos Go; não há painel web, apenas uma página inicial simples. Os módulos em cache ficam na pasta de dados da aplicação (armazenamento em disco); não é necessária uma base de dados externa. Por predefinição não tem início de sessão, usa HTTP simples e obtém módulos da internet a pedido: apenas LAN de confiança, nunca o exponha à internet. Primeira transferência de cerca de 78 MB."
+
+[cs-cz]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens je proxy a úložiště modulů Go na vašem NAS TerraMaster v jednom kontejneru. Zabaleno z oficiálního obrazu kontejneru gomods/athens (MIT). Nasměrujte GOPROXY na http://<adresa NAS>:18169 pro stahování a ukládání modulů Go do mezipaměti; není zde webový přehled, jen jednoduchá domovská stránka. Moduly v mezipaměti zůstávají ve složce dat aplikace (diskové úložiště); externí databáze není potřeba. Ve výchozím nastavení nemá přihlášení, používá prosté HTTP a moduly stahuje z internetu na vyžádání: pouze důvěryhodná LAN, nikdy jej nevystavujte internetu. První stažení asi 78 MB."
+
+[da-dk]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens er en Go-modulproxy og et datalager på din TerraMaster NAS i en enkelt container. Pakket fra det officielle gomods/athens-containerimage (MIT). Peg GOPROXY på http://<NAS-adresse>:18169 for at hente og cache Go-moduler; der er intet webdashboard, kun en enkel startside. Cachede moduler bliver i appens datamappe (disklager); ingen ekstern database er nødvendig. Som standard er der ingen login, den bruger almindelig HTTP og henter moduler fra internettet efter behov: kun betroet LAN, udsæt den aldrig for internettet. Første download cirka 78 MB."
+
+[nl-nl]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens is een Go-moduleproxy en gegevensopslag op uw TerraMaster NAS, in één container. Verpakt vanuit de officiële gomods/athens-containerimage (MIT). Richt GOPROXY op http://<NAS-adres>:18169 om Go-modules op te halen en te cachen; er is geen webdashboard, alleen een eenvoudige startpagina. Gecachte modules blijven in de app-gegevensmap (schijfopslag); geen externe database nodig. Standaard is er geen aanmelding, het gebruikt gewoon HTTP en haalt modules op aanvraag van internet: alleen vertrouwd LAN, stel het nooit bloot aan internet. Eerste download ongeveer 78 MB."
+
+[nb-no]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens er en Go-modulproxy og et datalager på TerraMaster NAS-en din, i én enkelt container. Pakket fra det offisielle gomods/athens-containerbildet (MIT). Pek GOPROXY mot http://<NAS-adresse>:18169 for å hente og bufre Go-moduler; det finnes ikke noe webdashbord, bare en enkel hjemmeside. Bufrede moduler blir i appens datamappe (disklagring); ingen ekstern database er nødvendig. Som standard er det ingen innlogging, den bruker vanlig HTTP og henter moduler fra internett ved behov: kun pålitelig LAN, aldri eksponer den for internett. Første nedlasting omtrent 78 MB."
+
+[sv-se]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens är en Go-modulproxy och ett datalager på din TerraMaster NAS, i en enda container. Paketerad från den officiella gomods/athens-containerbilden (MIT). Rikta GOPROXY mot http://<NAS-adress>:18169 för att hämta och cachelagra Go-moduler; det finns ingen webbpanel, bara en enkel startsida. Cachelagrade moduler stannar i appens datamapp (disklagring); ingen extern databas behövs. Som standard finns ingen inloggning, den använder vanlig HTTP och hämtar moduler från internet vid behov: endast betrott LAN, exponera den aldrig för internet. Första nedladdningen cirka 78 MB."
+
+[el-gr]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Το Athens είναι ένας διακομιστής μεσολάβησης και αποθήκη μονάδων Go στο TerraMaster NAS σας, σε ένα μόνο κοντέινερ. Συσκευασμένο από την επίσημη εικόνα κοντέινερ gomods/athens (MIT). Στρέψτε το GOPROXY στο http://<διεύθυνση NAS>:18169 για λήψη και προσωρινή αποθήκευση μονάδων Go· δεν υπάρχει πίνακας ελέγχου web, μόνο μια απλή αρχική σελίδα. Οι μονάδες στην προσωρινή μνήμη παραμένουν στον φάκελο δεδομένων της εφαρμογής (αποθήκευση σε δίσκο)· δεν χρειάζεται εξωτερική βάση δεδομένων. Από προεπιλογή δεν έχει σύνδεση, χρησιμοποιεί απλό HTTP και φέρνει μονάδες από το διαδίκτυο κατ' απαίτηση: μόνο αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 78 MB."
+
+[ro-ro]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens este un proxy și depozit de module Go pe NAS-ul dvs. TerraMaster, într-un singur container. Împachetat din imaginea oficială de container gomods/athens (MIT). Îndreptați GOPROXY către http://<adresa NAS>:18169 pentru a prelua și stoca în cache module Go; nu există un panou web, doar o pagină principală simplă. Modulele din cache rămân în folderul de date al aplicației (stocare pe disc); nu este necesară o bază de date externă. Implicit nu are autentificare, folosește HTTP simplu și preia module de pe internet la cerere: numai LAN de încredere, nu îl expuneți niciodată la internet. Prima descărcare aproximativ 78 MB."
+
+[th-th]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens คือพร็อกซีและที่เก็บโมดูล Go บน TerraMaster NAS ของคุณ ในคอนเทนเนอร์เดียว แพ็กเกจจากอิมเมจคอนเทนเนอร์อย่างเป็นทางการ gomods/athens (MIT) ชี้ GOPROXY ไปที่ http://<ที่อยู่ NAS>:18169 เพื่อดึงและแคชโมดูล Go ไม่มีแดชบอร์ดเว็บ มีเพียงหน้าแรกแบบเรียบง่าย โมดูลที่แคชไว้จะอยู่ในโฟลเดอร์ข้อมูลของแอป (พื้นที่เก็บข้อมูลบนดิสก์) ไม่ต้องใช้ฐานข้อมูลภายนอก โดยค่าเริ่มต้นไม่มีการเข้าสู่ระบบ ใช้ HTTP ธรรมดา และดึงโมดูลจากอินเทอร์เน็ตตามต้องการ ใช้เฉพาะ LAN ที่เชื่อถือได้เท่านั้น อย่าเปิดเผยสู่อินเทอร์เน็ต ดาวน์โหลดครั้งแรกประมาณ 78 MB"
+
+[vi-vn]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens là proxy và kho lưu trữ mô-đun Go trên NAS TerraMaster của bạn, trong một container duy nhất. Được đóng gói từ hình ảnh container chính thức gomods/athens (MIT). Trỏ GOPROXY tới http://<địa chỉ NAS>:18169 để lấy và lưu đệm các mô-đun Go; không có bảng điều khiển web, chỉ có trang chủ đơn giản. Các mô-đun đã lưu đệm nằm trong thư mục dữ liệu của ứng dụng (lưu trữ trên đĩa); không cần cơ sở dữ liệu bên ngoài. Mặc định không có đăng nhập, dùng HTTP thuần và lấy mô-đun từ internet theo yêu cầu: chỉ dùng trong LAN tin cậy, không bao giờ phơi bày ra internet. Lần tải đầu khoảng 78 MB."
+
+[id-id]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens adalah proxy dan penyimpanan modul Go di NAS TerraMaster Anda, dalam satu kontainer. Dikemas dari image kontainer resmi gomods/athens (MIT). Arahkan GOPROXY ke http://<alamat NAS>:18169 untuk mengambil dan menyimpan cache modul Go; tidak ada dasbor web, hanya halaman beranda sederhana. Modul yang tersimpan di cache tetap berada di folder data aplikasi (penyimpanan disk); tidak memerlukan database eksternal. Secara default tidak ada login, menggunakan HTTP biasa, dan mengambil modul dari internet sesuai permintaan: hanya LAN tepercaya, jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 78 MB."
+
+[ar-sa]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens هو وكيل ومخزن لوحدات Go على جهاز TerraMaster NAS الخاص بك، في حاوية واحدة. مُجمّع من صورة الحاوية الرسمية gomods/athens (MIT). وجّه GOPROXY إلى http://<عنوان NAS>:18169 لجلب وحدات Go وتخزينها مؤقتًا؛ لا توجد لوحة تحكم ويب، فقط صفحة رئيسية بسيطة. تبقى الوحدات المخزنة مؤقتًا في مجلد بيانات التطبيق (تخزين على القرص)؛ لا حاجة لقاعدة بيانات خارجية. افتراضيًا لا يوجد تسجيل دخول، ويستخدم HTTP عاديًا، ويجلب الوحدات من الإنترنت عند الطلب: شبكة محلية موثوقة فقط، لا تعرّضه للإنترنت أبدًا. التنزيل الأول حوالي 78 ميغابايت."
+
+[he-il]
+name = "Athens"
+auth = "__PUBLISHER__"
+descript = "Athens הוא פרוקסי ומאגר מודולי Go ב-NAS TerraMaster שלך, במכולה אחת. ארוז מתמונת המכולה הרשמית gomods/athens (MIT). כוון את GOPROXY אל http://<כתובת NAS>:18169 כדי להביא מודולי Go ולאחסנם במטמון; אין לוח מחוונים אינטרנטי, רק דף בית פשוט. המודולים במטמון נשארים בתיקיית הנתונים של האפליקציה (אחסון בדיסק); אין צורך במסד נתונים חיצוני. כברירת מחדל אין התחברות, הוא משתמש ב-HTTP רגיל ומביא מודולים מהאינטרנט לפי דרישה: רשת מקומית מהימנה בלבד, לעולם אל תחשוף אותו לאינטרנט. ההורדה הראשונה כ-78 MB."
