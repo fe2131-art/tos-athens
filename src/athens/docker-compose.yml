@@ -10,16 +10,21 @@ services:
     image: gomods/athens:v0.20.0
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image declares no User
+    # (single Go binary, no entrypoint). Runs as
+    # 1000:1000; the TOS installer chowns the data
+    # folder to this user.
+    user: "1000:1000"
+    # Athens defaults to in-memory storage, which
+    # loses every cached module on restart. This
+    # package switches it to disk storage (see the
+    # environment below) rooted at /var/lib/athens
+    # and mounts the TOS data folder there, so the
+    # cached Go modules survive restarts and
+    # upgrades (verified live). An empty folder is
+    # safe: Athens creates the module tree on first
+    # fetch.
     volumes:
-      # Athens defaults to in-memory storage, which
-      # loses every cached module on restart. This
-      # package switches it to disk storage (see the
-      # environment below) rooted at /var/lib/athens
-      # and mounts the TOS data folder there, so the
-      # cached Go modules survive restarts and
-      # upgrades (verified live). An empty folder is
-      # safe: Athens creates the module tree on first
-      # fetch.
       - /Volume1/DockerAppData/__APP_ID__/data:/var/lib/athens
     # Proxy port only (3000 inside the container):
     # the GOPROXY protocol endpoints, the simple
